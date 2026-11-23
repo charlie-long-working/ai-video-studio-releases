@@ -6,22 +6,28 @@ Landing page: https://charlie-long-working.github.io/ai-video-studio-releases/
 
 Trang tĩnh trong website/ được tự động deploy lên GitHub Pages khi nhánh main cập nhật.
 
-## Studio 0.2.5
+## Muse Auto 0.2.12
 
-Có trial miễn phí 1 ngày do người bán cấp bằng file, hạn từ lúc cấp và không kèm credit AI; người bán có thể cấp license số ngày tùy chọn; xem [hướng dẫn trial](docs/trial-guide.md). Bốn màn hình Studio / Tạo video / Ghép phim / Hàng đợi; sửa chọn ảnh cảnh và thêm công cụ prompt/caption affiliate local. Xem [bố cục mới](docs/workspace-navigation.md). Quản lý storyboard và thư viện ảnh/video theo dự án, lưu lựa chọn clip, nhập voice và ghép phim local. Ảnh AI, ảnh → video Muse, AI viết kịch bản và TTS API chưa mở. Xem [hướng dẫn Studio](docs/studio-user-guide.md) và [huỷ/xoá tác vụ](docs/queue-cancel-guide.md).
+Bản cho macOS (Apple Silicon, Intel) và Windows x64. Ba màn dùng hằng ngày:
+
+- **Bài giảng**: chọn bài trong SGK Ngữ văn 6–9 (theo phân phối chương trình, có yêu cầu cần đạt) và Lịch sử 6–12 của ba bộ sách, chọn người dạy, để Muse quay và tự đọc từng cảnh 10 giây rồi app dựng reel 9:16 hoặc video ngang 16:9. Có bản nháp miễn phí trên máy.
+- **Kênh video ngắn**: video dọc 9:16 (quiz, so sánh, timeline, đúng/sai…), Kế hoạch kênh từ tệp Excel, Muse giảng và gói đăng bài (MP4, caption, ảnh bìa).
+- **Hàng đợi**: đăng nhập Muse qua Chrome, theo dõi, tự gửi lại khi Muse không trả video.
+
+Studio, tạo video hàng loạt và ghép phim cho KOL/KOC đang hoàn thiện nên tạm khoá. Xem [hướng dẫn sử dụng có ảnh](https://charlie-long-working.github.io/ai-video-studio-releases/huong-dan.html), [hướng dẫn trial](docs/trial-guide.md) và [CHANGELOG](CHANGELOG.md).
 
 ## Trạng thái
 
 Tải bộ cài tại [Latest release](https://github.com/charlie-long-working/ai-video-studio-releases/releases/latest). Các bản chưa ký chứng chỉ nhà phát hành có thể hiện cảnh báo bảo mật; xem trạng thái chữ ký trong release notes.
 
-Tải bộ cài trong [Releases](https://github.com/charlie-long-working/ai-video-studio-releases/releases), chọn đúng hệ điều hành/kiến trúc và kiểm tra SHA256SUMS.txt. Mục Source code do GitHub tự sinh chỉ chứa tài liệu/trang giới thiệu của kho này.
+Tải bộ cài trong [Releases](https://github.com/charlie-long-working/ai-video-studio-releases/releases), chọn đúng hệ điều hành/kiến trúc và kiểm tra SHA256SUMS.txt (macOS) hoặc SHA256SUMS-windows.txt (Windows). Mục Source code do GitHub tự sinh chỉ chứa tài liệu/trang giới thiệu của kho này.
 
 ## Tải trực tiếp
 
 - [macOS Apple Silicon](https://github.com/charlie-long-working/ai-video-studio-releases/releases/latest/download/Muse-Auto-mac-arm64.dmg)
 - [macOS Intel](https://github.com/charlie-long-working/ai-video-studio-releases/releases/latest/download/Muse-Auto-mac-x64.dmg)
-- [Windows x64](https://github.com/charlie-long-working/ai-video-studio-releases/releases/download/v0.2.5/Muse-Auto-win-x64.exe)
-- [SHA256SUMS.txt](https://github.com/charlie-long-working/ai-video-studio-releases/releases/latest/download/SHA256SUMS.txt)
+- [Windows x64](https://github.com/charlie-long-working/ai-video-studio-releases/releases/download/v0.2.12/Muse-Auto-win-x64.exe)
+- [SHA256SUMS.txt](https://github.com/charlie-long-working/ai-video-studio-releases/releases/latest/download/SHA256SUMS.txt) (macOS) · [SHA256SUMS-windows.txt](https://github.com/charlie-long-working/ai-video-studio-releases/releases/download/v0.2.12/SHA256SUMS-windows.txt) (Windows)
 
 Các link cố định tự trỏ tới bản Latest đã phát hành.
 

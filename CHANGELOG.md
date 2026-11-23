@@ -1,5 +1,38 @@
 # Changelog
 
+Ghi chú đầy đủ của từng bản: [Releases](https://github.com/charlie-long-working/ai-video-studio-releases/releases). Hướng dẫn sử dụng: [huong-dan.html](https://charlie-long-working.github.io/ai-video-studio-releases/huong-dan.html).
+
+## 0.2.12
+
+- Tiêu đề slide bài giảng Ngữ văn hiện nội dung của yêu cầu cần đạt, bỏ cả chuỗi động từ ("Nhận biết và phân tích được…"); slide Thực hành tiếng Việt hiện đúng mục kiến thức. Lời giảng giữ nguyên câu đầy đủ.
+- Hướng dẫn sử dụng cập nhật cho macOS và Windows, thêm ảnh chọn tiết Ngữ văn, tạo bài Muse giảng từ ý tưởng kênh và gói đăng bài.
+
+## 0.2.11
+
+- Ngữ văn 6–9 (Kết nối tri thức, Chân trời sáng tạo, Cánh diều) có số tiết, khoảng tiết, học kì theo phân phối chương trình 140 tiết/năm và yêu cầu cần đạt CT GDPT 2018.
+- Bộ cài Windows được build và kiểm tra trên máy Windows thật bằng GitHub Actions.
+
+## 0.2.10
+
+- Muse giảng gắn với Kế hoạch kênh: ý tưởng chuyển "Đã dựng" khi bài Muse giảng có video; gói đăng bài (MP4, caption, ảnh bìa) cho bài Muse giảng.
+
+## 0.2.9
+
+- Màn Kênh video ngắn 9:16 (quiz, so sánh, timeline, đúng/sai, kịch bản cảnh) và Kế hoạch kênh từ tệp Excel.
+- SGK Lịch sử 10–12 kèm chuyên đề; giữ một giọng đọc giữa các cảnh Muse; app mở ở Bài giảng; video KOL/KOC tạm khoá "Sắp ra mắt".
+
+## 0.2.8
+
+- Màn Bài giảng: chọn bài SGK Ngữ văn, Lịch sử 6–9, chọn người dạy, Muse quay và tự đọc từng cảnh 10 giây, hoặc bản nháp trên máy.
+
+## 0.2.7
+
+- Studio theo dự án vào bản chuẩn; đăng nhập Muse và cấu hình AI chuyển về Hàng đợi.
+
+## 0.2.6
+
+- Bỏ giá cố định trong hộp Bản quyền / Kích hoạt, thêm nút xem giá và ưu đãi trên website.
+
 ## 0.2.5
 
 - License 12 tháng theo lịch; giữ quyền license cũ. Landing và checkout Việt/Anh thay gói vĩnh viễn bằng gói 12 tháng, ưu đãi 599.000đ / $24; cập nhật mô tả chạy đồng thời và ưu đãi tài khoản.
