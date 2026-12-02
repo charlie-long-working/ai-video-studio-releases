@@ -2,6 +2,15 @@
 
 Ghi chú đầy đủ của từng bản: [Releases](https://github.com/charlie-long-working/ai-video-studio-releases/releases). Hướng dẫn sử dụng: [huong-dan.html](https://charlie-long-working.github.io/ai-video-studio-releases/huong-dan.html).
 
+## 0.2.13
+
+- Bài Muse có thêm khung **9:16 · Dọc kín khung · TikTok**: Muse quay từng cảnh dọc kín màn hình, tiêu đề nổi phía trên, phụ đề phía dưới.
+- **Khoá mặt giáo viên** cho admin được chủ kênh cấp quyền: cảnh giáo viên được dựng lại từ ảnh gốc trên GPU của chủ kênh để khuôn mặt giống hệt ảnh. Cổng không chạy được thì app dừng trước khi dựng, không xuất video sai mặt.
+- Video bài giảng 1080p nét hơn (12 Mbps), phụ đề nhỏ gọn hơn, cảnh giáo viên bỏ đoạn Muse biến đổi mặt ở đầu clip, Muse không vẽ chữ lên hình.
+- Nhãn AI trên video bài giảng xuất ra (Luật Trí tuệ nhân tạo, hiệu lực 1/3/2026).
+- Quay Muse ổn định hơn: tải lại khung chat trước khi gửi lại, thử tải lại video lỗi, nhận ra thêm các câu Muse từ chối.
+- Thêm SGK Kết nối tri thức: Tiếng Việt 1–5, Lịch sử và Địa lí 4–5, Địa lí 6–12, Ngữ văn 10–12.
+
 ## 0.2.12
 
 - Tiêu đề slide bài giảng Ngữ văn hiện nội dung của yêu cầu cần đạt, bỏ cả chuỗi động từ ("Nhận biết và phân tích được…"); slide Thực hành tiếng Việt hiện đúng mục kiến thức. Lời giảng giữ nguyên câu đầy đủ.

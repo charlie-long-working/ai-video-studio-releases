@@ -6,11 +6,11 @@ Landing page: https://charlie-long-working.github.io/ai-video-studio-releases/
 
 Trang tĩnh trong website/ được tự động deploy lên GitHub Pages khi nhánh main cập nhật.
 
-## Muse Auto 0.2.12
+## Muse Auto 0.2.13
 
 Bản cho macOS (Apple Silicon, Intel) và Windows x64. Ba màn dùng hằng ngày:
 
-- **Bài giảng**: chọn bài trong SGK Ngữ văn 6–9 (theo phân phối chương trình, có yêu cầu cần đạt) và Lịch sử 6–12 của ba bộ sách, chọn người dạy, để Muse quay và tự đọc từng cảnh 10 giây rồi app dựng reel 9:16 hoặc video ngang 16:9. Có bản nháp miễn phí trên máy.
+- **Bài giảng**: chọn bài trong SGK Ngữ văn 6–9 (theo phân phối chương trình, có yêu cầu cần đạt), Lịch sử 6–12 của ba bộ sách và thêm Kết nối tri thức Tiếng Việt 1–5, Lịch sử và Địa lí 4–5, Địa lí 6–12, Ngữ văn 10–12, chọn người dạy, để Muse quay và tự đọc từng cảnh 10 giây rồi app dựng video dọc 9:16 kín khung, reel 9:16 hoặc video ngang 16:9. Có bản nháp miễn phí trên máy.
 - **Kênh video ngắn**: video dọc 9:16 (quiz, so sánh, timeline, đúng/sai…), Kế hoạch kênh từ tệp Excel, Muse giảng và gói đăng bài (MP4, caption, ảnh bìa).
 - **Hàng đợi**: đăng nhập Muse qua Chrome, theo dõi, tự gửi lại khi Muse không trả video.
 
@@ -26,8 +26,8 @@ Tải bộ cài trong [Releases](https://github.com/charlie-long-working/ai-vide
 
 - [macOS Apple Silicon](https://github.com/charlie-long-working/ai-video-studio-releases/releases/latest/download/Muse-Auto-mac-arm64.dmg)
 - [macOS Intel](https://github.com/charlie-long-working/ai-video-studio-releases/releases/latest/download/Muse-Auto-mac-x64.dmg)
-- [Windows x64](https://github.com/charlie-long-working/ai-video-studio-releases/releases/download/v0.2.12/Muse-Auto-win-x64.exe)
-- [SHA256SUMS.txt](https://github.com/charlie-long-working/ai-video-studio-releases/releases/latest/download/SHA256SUMS.txt) (macOS) · [SHA256SUMS-windows.txt](https://github.com/charlie-long-working/ai-video-studio-releases/releases/download/v0.2.12/SHA256SUMS-windows.txt) (Windows)
+- [Windows x64](https://github.com/charlie-long-working/ai-video-studio-releases/releases/download/v0.2.13/Muse-Auto-win-x64.exe)
+- [SHA256SUMS.txt](https://github.com/charlie-long-working/ai-video-studio-releases/releases/latest/download/SHA256SUMS.txt) (macOS) · [SHA256SUMS-windows.txt](https://github.com/charlie-long-working/ai-video-studio-releases/releases/download/v0.2.13/SHA256SUMS-windows.txt) (Windows)
 
 Các link cố định tự trỏ tới bản Latest đã phát hành.
 
